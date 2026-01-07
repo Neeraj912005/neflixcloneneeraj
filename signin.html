@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In - Netflix</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="signin-container">
+        <nav class="signin-nav">
+            <a href="index.html"><img width="69" src="/logo.svg" alt="Netflix"></a>
+        </nav>
+        
+        <div class="signin-box">
+            <div class="signin-form-container">
+                <h1 class="signin-title">Sign In</h1>
+                
+                <form class="signin-form" id="signinForm">
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required>
+                        <label for="email">Email or phone number</label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="password" id="password" name="password" required>
+                        <label for="password">Password</label>
+                        <span class="show-password" id="showPassword">Show</span>
+                    </div>
+                    
+                    <button type="submit" class="signin-submit-btn">Sign In</button>
+                    
+                    <div class="form-options">
+                        <div class="remember-me">
+                            <input type="checkbox" id="remember" name="remember">
+                            <label for="remember">Remember me</label>
+                        </div>
+                        <a href="#" class="help-link">Need help?</a>
+                    </div>
+                </form>
+                
+                <div class="signin-footer">
+                    <p class="new-to-netflix">
+                        New to Netflix? <a href="index.html">Sign up now</a>.
+                    </p>
+                    <p class="captcha-text">
+                        This page is protected by Google reCAPTCHA to ensure you're not a bot. 
+                        <a href="#">Learn more</a>.
+                    </p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="signin-background">
+            <div class="signin-overlay"></div>
+        </div>
+    </div>
+
+    <script>
+        // Form label animation
+        const inputs = document.querySelectorAll('.form-group input');
+        inputs.forEach(input => {
+            input.addEventListener('focus', function() {
+                this.parentElement.classList.add('focused');
+            });
+            
+            input.addEventListener('blur', function() {
+                if (this.value === '') {
+                    this.parentElement.classList.remove('focused');
+                }
+            });
+            
+            // Check if input has value on load
+            if (input.value !== '') {
+                input.parentElement.classList.add('focused');
+            }
+        });
+
+        // Show/Hide password
+        const showPassword = document.getElementById('showPassword');
+        const passwordInput = document.getElementById('password');
+        
+        showPassword.addEventListener('click', function() {
+            if (passwordInput.type === 'password') {
+                passwordInput.type = 'text';
+                this.textContent = 'Hide';
+            } else {
+                passwordInput.type = 'password';
+                this.textContent = 'Show';
+            }
+        });
+
+        // Form submission
+        document.getElementById('signinForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            // Add your form submission logic here
+            alert('Sign in functionality would be implemented here!');
+        });
+    </script>
+</body>
+
+</html>
+

@@ -1,0 +1,743 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: black;
+    overflow-x: hidden;
+    width: 100%;
+}
+
+.main {
+    background-image: url("bg.jpg");
+    background-position: center center;
+    background-size: max(1000px, 100vw);
+    background-repeat: no-repeat;
+    height: 70vh;
+    position: relative;
+    overflow: hidden;
+}
+
+.main .box {
+    height: 70vh;
+    width: 100%;
+    opacity: 0.6;
+    position: absolute;
+    top: 0;
+    background-color: black;
+}
+
+nav {
+    max-width: 80vw;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 62px;
+}
+
+nav img {
+    color: red;
+    width: 114px;
+    position: relative;
+    z-index: 10;
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+}
+
+nav a {
+    text-decoration: none;
+    display: inline-block;
+}
+.hero{
+    height: calc(100% - 62px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    font-size: 30px;
+    gap: 23px;
+    padding: 0 30px;
+    text-align: center;
+    animation: heroFadeIn 1.2s ease-out forwards;
+}
+.line1{
+font-weight: 300;
+text-align: center;
+animation: fadeInUp 0.8s ease-out 0.2s both;
+}
+.line2{
+    font-size: 20px;
+    margin-top: 20px;
+    text-align: center;
+    animation: fadeInUp 0.8s ease-out 0.4s both;
+}
+.line3{
+     font-size: 20px;
+    margin-top: 20px;
+    text-align: center;
+    animation: fadeInUp 0.8s ease-out 0.6s both;
+}
+.input{
+    height: 300px;
+    width: 300px;
+    margin-top:-180px;
+    padding-left: 500px;
+    height: 300px;
+    width: 300px;
+}
+.sepration{
+    height: 7px;
+    background-color: gray;
+}
+.btn{
+    padding: 3px 8px;
+    font-weight: bold;
+    background-color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+.red-sm{
+    background-color: red;
+    color: white;
+    padding: 3px 24px;
+    font-size: 20px;
+    border-radius: 6px;
+}
+.red-btn{
+    background-color: red;
+    color: white;
+    padding: 3px 24px;
+    font-size: 20px;
+    border-radius: 6px;
+} 
+
+.btn-lng{
+    
+    padding: 3px 24px;
+    font-size: 20px;
+    border-radius: 6px;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.red-sm:hover,
+.red-btn:hover {
+    background-color: #e50914;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+.main input {
+    padding: 7px 101px 8px 14px;
+    color: white;
+    font-size: 12px;
+    border-radius: 4px;
+    background-color: rgba(23, 23, 23, 0.7);
+    border: 1px solid rgba(246, 238, 238, 0.5);
+}
+.first {
+    display: flex;
+    justify-content: space-between;
+    max-width: 70vw;
+    margin: auto;
+    color: white;
+    align-items: center;
+    gap: 160px;
+    padding: 60px 0;
+    background-color: #000;
+    animation: sectionFade 1s ease-out forwards;
+}
+.text {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+section.first>div.text :nth-child(1),
+div.second>div.text :nth-child(1) {
+    font-size: 48px;
+    font-weight: bolder;
+    line-height: 1.2;
+}
+
+section.first>div.text :nth-child(2),
+div.second>div.text :nth-child(2) {
+    font-size: 24px;
+    line-height: 1.5;
+}
+
+
+
+
+.secImg {
+    position: relative;
+}
+
+.secImg img {
+    width: 555px;
+    position: relative;
+    z-index: 10;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.secImg img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 18px 45px rgba(0,0,0,0.8);
+}
+
+.secImg video {
+    width: 555px;
+    position: relative;
+    z-index: 10;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.secImg video:hover {
+    transform: scale(1.03);
+    box-shadow: 0 18px 45px rgba(0,0,0,0.8);
+}
+.second {
+    display: flex;
+    justify-content: space-between;
+    max-width: 70vw;
+    margin: auto;
+    color: white;
+    gap: 50px;
+    align-items: center;
+    padding: 60px 0;
+    background-color: #000;
+    animation: sectionFade 1s ease-out forwards;
+}
+footer {
+    color: white;
+    max-width: 60vw;
+    margin: auto;
+    padding: 60px;
+    background-color: #000;
+    position: relative;
+    z-index: 1;
+}
+
+footer .questions {
+    padding: 34px 0;
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    color: white;
+    gap: 20px;
+}
+
+.footer-item {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.footer-item a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.2s ease;
+}
+
+.footer-item a:hover {
+    color: rgba(255, 255, 255, 0.9);
+    text-decoration: underline;
+}
+
+/* Animations */
+@keyframes heroFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes sectionFade {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive styles */
+@media (max-width: 960px) {
+    nav {
+        max-width: 90vw;
+    }
+
+    .hero {
+        font-size: 24px;
+    }
+
+    .main input {
+        width: 100%;
+        max-width: 350px;
+        padding: 10px 14px;
+        margin-bottom: 10px;
+    }
+
+    .hero > div {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .first,
+    .second {
+        max-width: 90vw;
+        gap: 40px;
+    }
+
+    .secImg img,
+    .secImg video {
+        width: 100%;
+        max-width: 450px;
+    }
+
+    section.first>div.text :nth-child(1),
+    div.second>div.text :nth-child(1) {
+        font-size: 36px;
+    }
+
+    section.first>div.text :nth-child(2),
+    div.second>div.text :nth-child(2) {
+        font-size: 18px;
+    }
+
+    footer {
+        max-width: 90vw;
+        padding: 40px 20px;
+    }
+
+    .footer {
+        grid-template-columns: 1fr 1fr;
+        row-gap: 20px;
+        gap: 16px;
+    }
+}
+
+@media (max-width: 600px) {
+    .main {
+        height: auto;
+        padding-bottom: 40px;
+    }
+
+    .main .box {
+        height: 100%;
+    }
+
+    nav {
+        max-width: 95vw;
+        padding: 16px 0;
+    }
+
+    nav img {
+        width: 90px;
+    }
+
+    .hero {
+        font-size: 20px;
+        padding: 0 16px;
+        gap: 16px;
+    }
+
+    .line2,
+    .line3 {
+        font-size: 16px;
+    }
+
+    .first,
+    .second {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .second {
+        flex-direction: column-reverse;
+    }
+
+    .secImg img,
+    .secImg video {
+        max-width: 100%;
+    }
+
+    footer {
+        max-width: 95vw;
+        padding: 40px 16px;
+    }
+
+    footer .questions {
+        font-size: 14px;
+        padding: 20px 0;
+    }
+
+    .footer {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .footer-item {
+        gap: 12px;
+    }
+
+    .footer-item a {
+        font-size: 12px;
+    }
+}
+
+/* Sign In Page Styles */
+.signin-container {
+    min-height: 100vh;
+    background-color: #000;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.signin-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("bg.jpg");
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    z-index: 0;
+}
+
+.signin-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.signin-nav {
+    max-width: 90vw;
+    margin: 0 auto;
+    padding: 20px 0;
+    position: relative;
+    z-index: 10;
+    animation: fadeInDown 0.6s ease-out;
+}
+
+.signin-nav img {
+    width: 150px;
+    height: auto;
+}
+
+.signin-box {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    position: relative;
+    z-index: 10;
+}
+
+.signin-form-container {
+    background-color: rgba(0, 0, 0, 0.85);
+    border-radius: 8px;
+    padding: 60px 68px;
+    max-width: 450px;
+    width: 100%;
+    animation: signinFadeIn 0.8s ease-out;
+    box-shadow: 0 0 50px rgba(0, 0, 0, 0.8);
+}
+
+.signin-title {
+    color: #fff;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 28px;
+    animation: fadeInUp 0.6s ease-out 0.2s both;
+}
+
+.signin-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.form-group {
+    position: relative;
+    margin-bottom: 16px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 16px 20px;
+    background-color: #333;
+    border: none;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+.form-group input:focus {
+    outline: none;
+    background-color: #454545;
+}
+
+.form-group input:focus + label,
+.form-group.focused label {
+    top: 8px;
+    font-size: 11px;
+    color: #8c8c8c;
+}
+
+.form-group label {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #8c8c8c;
+    font-size: 16px;
+    pointer-events: none;
+    transition: all 0.2s ease;
+}
+
+.form-group:has(input[type="password"]) {
+    position: relative;
+}
+
+.show-password {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #b3b3b3;
+    font-size: 14px;
+    cursor: pointer;
+    user-select: none;
+    transition: color 0.2s ease;
+}
+
+.show-password:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.signin-submit-btn {
+    width: 100%;
+    padding: 16px;
+    background-color: #e50914;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 24px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.signin-submit-btn:hover {
+    background-color: #f40612;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(229, 9, 20, 0.4);
+}
+
+.signin-submit-btn:active {
+    transform: translateY(0);
+}
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 12px;
+    font-size: 13px;
+}
+
+.remember-me {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #b3b3b3;
+}
+
+.remember-me input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.remember-me label {
+    cursor: pointer;
+    user-select: none;
+}
+
+.help-link {
+    color: #b3b3b3;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.help-link:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.signin-footer {
+    margin-top: 40px;
+    font-size: 13px;
+    color: #8c8c8c;
+}
+
+.new-to-netflix {
+    margin-bottom: 16px;
+}
+
+.new-to-netflix a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.new-to-netflix a:hover {
+    text-decoration: underline;
+}
+
+.captcha-text {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.captcha-text a {
+    color: #0071eb;
+    text-decoration: none;
+}
+
+.captcha-text a:hover {
+    text-decoration: underline;
+}
+
+/* Sign In Page Animations */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes signinFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Sign In Page Responsive */
+@media (max-width: 600px) {
+    .signin-form-container {
+        padding: 40px 24px;
+        max-width: 100%;
+    }
+
+    .signin-title {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    .form-group input {
+        padding: 14px 16px;
+        font-size: 14px;
+    }
+
+    .signin-submit-btn {
+        padding: 14px;
+        font-size: 14px;
+    }
+
+    .form-options {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .signin-nav img {
+        width: 100px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+   
+    
+    
+   
+
+
